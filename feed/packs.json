@@ -1,0 +1,255 @@
+{
+  "format": 1,
+  "packs": {
+    "makra-stack": {
+      "name": "makra-stack",
+      "kind": "stack",
+      "version": "0.1.10",
+      "label": "Makra on this computer (backend + UI)",
+      "description": "The Makra inside the app. Installing a newer one restarts the local backend — the app itself stays as it is.",
+      "tool": null,
+      "port": null,
+      "entry": null,
+      "healthPath": null,
+      "mcp": null,
+      "env": null,
+      "requires": [],
+      "borrow": {},
+      "sizeBytes": 244691743,
+      "builtAt": "2026-11-03T23:43:59.199Z",
+      "commit": "7a7cb8f",
+      "files": [
+        {
+          "name": "makra-stack-0.1.10-darwin-arm64.tgz",
+          "platform": "darwin-arm64",
+          "size": 95041344,
+          "sha256": "9037a9c8abae34d4baa5cbc388ba367b29bd4099067cb2d258d47bfab2346faa"
+        },
+        {
+          "name": "makra-stack-0.1.10-darwin-x64.tgz",
+          "platform": "darwin-x64",
+          "size": 99538063,
+          "sha256": "bc9a3685389c1d8b7a498c0cb4e6e512595fea8860741d1327e6d1b65e69bd0b"
+        }
+      ]
+    },
+    "browser-agent": {
+      "name": "browser-agent",
+      "kind": "service",
+      "version": "1.3.0",
+      "label": "Browser automation",
+      "description": "Drive the web in your own Chrome through the Makra extension: the browser_task subagent and step-by-step browser tools.",
+      "tool": "browser",
+      "port": 3100,
+      "entry": "dist/src/index.js",
+      "healthPath": "/api/health",
+      "mcp": "mcp/dist/server.js",
+      "env": {
+        "port": "BROWSER_SERVICE_PORT",
+        "token": "BROWSER_SERVICE_TOKEN",
+        "url": "BROWSER_AGENT_URL",
+        "mcpToken": "BROWSER_AGENT_TOKEN",
+        "mcp": "BROWSER_AGENT_MCP"
+      },
+      "requires": [
+        "chrome-extension"
+      ],
+      "borrow": {
+        "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
+      },
+      "sizeBytes": 106469687,
+      "builtAt": "2026-11-03T23:44:20.860Z",
+      "commit": "7a7cb8f",
+      "files": [
+        {
+          "name": "browser-agent-1.3.0-darwin-arm64.tgz",
+          "platform": "darwin-arm64",
+          "size": 28119211,
+          "sha256": "1b3e5a8710cc24966cec9e8c1335b6287a09a6e97c08744b38ff3e539a06a431"
+        }
+      ]
+    },
+    "image-agent": {
+      "name": "image-agent",
+      "kind": "service",
+      "version": "0.1.0",
+      "label": "Image generation",
+      "description": "Generate and revise images from a prompt (image_generate / image_revise / image_task) with your OpenAI key.",
+      "tool": "image-gen",
+      "port": 5800,
+      "entry": "dist/src/index.js",
+      "healthPath": "/",
+      "mcp": "mcp/dist/server.js",
+      "env": {
+        "port": "IMAGE_SERVICE_PORT",
+        "token": "IMAGE_SERVICE_TOKEN",
+        "url": "IMAGE_AGENT_URL",
+        "mcpToken": "IMAGE_AGENT_TOKEN",
+        "mcp": "IMAGE_AGENT_MCP"
+      },
+      "requires": [
+        "key:openai"
+      ],
+      "borrow": {
+        "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
+      },
+      "sizeBytes": 41328606,
+      "builtAt": "2026-11-03T23:44:32.881Z",
+      "commit": "7a7cb8f",
+      "files": [
+        {
+          "name": "image-agent-0.1.0-any.tgz",
+          "platform": "any",
+          "size": 10643382,
+          "sha256": "58884a2b7aeb4dd53c577a591a1b9bca6cfdf7dc3fc8179220574c7a97411a1e"
+        }
+      ]
+    },
+    "pm-system": {
+      "name": "pm-system",
+      "kind": "service",
+      "version": "0.1.0",
+      "label": "Advanced planning",
+      "description": "The Planning API: phases → milestones → stories → tasks with per-task plans, run by its own Claude agent.",
+      "tool": "pm",
+      "port": 5810,
+      "entry": "dist/src/index.js",
+      "healthPath": "/api/health",
+      "mcp": "mcp/dist/server.js",
+      "env": {
+        "port": "PM_AGENT_PORT",
+        "token": "PM_AGENT_TOKEN",
+        "url": "PM_AGENT_URL",
+        "mcpToken": "PM_AGENT_TOKEN",
+        "mcp": "PM_AGENT_MCP"
+      },
+      "requires": [
+        "brain:claude"
+      ],
+      "borrow": {
+        "node_modules/@anthropic-ai": "node_modules/@anthropic-ai",
+        "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
+      },
+      "sizeBytes": 32131540,
+      "builtAt": "2026-11-03T23:44:38.624Z",
+      "commit": "7a7cb8f",
+      "files": [
+        {
+          "name": "pm-system-0.1.0-any.tgz",
+          "platform": "any",
+          "size": 7437901,
+          "sha256": "ebf3984abc4189cccd2d5ad939ee7457ef0a2b4ef0edf471d10320e1fdb2c025"
+        }
+      ]
+    },
+    "3dartist-agent": {
+      "name": "3dartist-agent",
+      "kind": "service",
+      "version": "0.1.0",
+      "label": "3D models",
+      "description": "Generate and texture 3D models from a prompt or an image (model_generate / model_texture / model_task) through Meshy.",
+      "tool": "3d-gen",
+      "port": 5820,
+      "entry": "dist/src/index.js",
+      "healthPath": "/api/health",
+      "mcp": "mcp/dist/server.js",
+      "env": {
+        "port": "MESH_SERVICE_PORT",
+        "token": "MESH_SERVICE_TOKEN",
+        "url": "MESH_AGENT_URL",
+        "mcpToken": "MESH_AGENT_TOKEN",
+        "mcp": "MESH_AGENT_MCP"
+      },
+      "requires": [
+        "key:meshy"
+      ],
+      "borrow": {
+        "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
+      },
+      "sizeBytes": 42568480,
+      "builtAt": "2026-11-03T23:44:48.090Z",
+      "commit": "7a7cb8f",
+      "files": [
+        {
+          "name": "3dartist-agent-0.1.0-any.tgz",
+          "platform": "any",
+          "size": 10983286,
+          "sha256": "7d8f648f0921efb18a3985f2208d6abc78a1e1f003bc15b5ec2c36831323e5b8"
+        }
+      ]
+    },
+    "x-query-by-grok-agent": {
+      "name": "x-query-by-grok-agent",
+      "kind": "service",
+      "version": "0.1.0",
+      "label": "Search X (Grok)",
+      "description": "Ask Grok about X: x_ask / x_find_posts / x_user_activity / x_pulse over its x_search, with your xAI key. Owner-only in the backend.",
+      "tool": "x-search",
+      "port": 5830,
+      "entry": "dist/src/index.js",
+      "healthPath": "/api/health",
+      "mcp": "mcp/dist/server.js",
+      "env": {
+        "port": "X_QUERY_SERVICE_PORT",
+        "token": "X_QUERY_SERVICE_TOKEN",
+        "url": "X_QUERY_AGENT_URL",
+        "mcpToken": "X_QUERY_AGENT_TOKEN",
+        "mcp": "X_QUERY_AGENT_MCP"
+      },
+      "requires": [
+        "key:xai"
+      ],
+      "borrow": {
+        "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
+      },
+      "sizeBytes": 17547843,
+      "builtAt": "2026-11-03T23:44:55.486Z",
+      "commit": "7a7cb8f",
+      "files": [
+        {
+          "name": "x-query-by-grok-agent-0.1.0-any.tgz",
+          "platform": "any",
+          "size": 4086224,
+          "sha256": "b537ee1dacdec00d28004174c42c3181d56cc7d0304ec3ed13bd11643e6a833f"
+        }
+      ]
+    },
+    "agentmail": {
+      "name": "agentmail",
+      "kind": "service",
+      "version": "0.1.0",
+      "label": "Email for the agent",
+      "description": "mail_search / mail_read / mail_thread / mail_send over the agent's own Google mailbox; the service holds the mailbox credentials. Owner-only in the backend.",
+      "tool": "mail",
+      "port": 5840,
+      "entry": "dist/src/index.js",
+      "healthPath": "/api/health",
+      "mcp": "mcp/dist/server.js",
+      "env": {
+        "port": "AGENTMAIL_PORT",
+        "token": "AGENTMAIL_TOKEN",
+        "url": "AGENTMAIL_URL",
+        "mcpToken": "AGENTMAIL_TOKEN",
+        "mcp": "AGENTMAIL_MCP"
+      },
+      "requires": [
+        "mailbox:google"
+      ],
+      "borrow": {
+        "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
+      },
+      "sizeBytes": 30278392,
+      "builtAt": "2026-11-03T23:44:59.879Z",
+      "commit": "7a7cb8f",
+      "files": [
+        {
+          "name": "agentmail-0.1.0-any.tgz",
+          "platform": "any",
+          "size": 7612094,
+          "sha256": "3989d50a9494fc69a7e4820a5fe5637db37dca1517cac350f0ae94337a84f7e2"
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-11-03T23:45:02.237Z"
+}
