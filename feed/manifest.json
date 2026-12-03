@@ -1,0 +1,39 @@
+{
+  "platforms": {
+    "darwin": {
+      "version": "0.1.14",
+      "files": [
+        {
+          "name": "Makra-0.1.14-mac-arm64.dmg",
+          "arch": "arm64",
+          "kind": "installer",
+          "ext": "dmg",
+          "size": 376097863
+        },
+        {
+          "name": "Makra-0.1.14-mac-arm64.zip",
+          "arch": "arm64",
+          "kind": "archive",
+          "ext": "zip",
+          "size": 378642587
+        },
+        {
+          "name": "Makra-0.1.14-mac-x64.dmg",
+          "arch": "x64",
+          "kind": "installer",
+          "ext": "dmg",
+          "size": 387559995
+        },
+        {
+          "name": "Makra-0.1.14-mac-x64.zip",
+          "arch": "x64",
+          "kind": "archive",
+          "ext": "zip",
+          "size": 390146360
+        }
+      ]
+    }
+  },
+  "version": "0.1.14",
+  "publishedAt": "2026-11-20T12:19:06.572Z"
+}
