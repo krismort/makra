@@ -1,39 +1,39 @@
 {
   "platforms": {
     "darwin": {
-      "version": "0.1.14",
+      "version": "0.1.15",
       "files": [
         {
-          "name": "Makra-0.1.14-mac-arm64.dmg",
+          "name": "Makra-0.1.15-mac-arm64.dmg",
           "arch": "arm64",
           "kind": "installer",
           "ext": "dmg",
-          "size": 376097863
+          "size": 214449281
         },
         {
-          "name": "Makra-0.1.14-mac-arm64.zip",
+          "name": "Makra-0.1.15-mac-arm64.zip",
           "arch": "arm64",
           "kind": "archive",
           "ext": "zip",
-          "size": 378642587
+          "size": 237466816
         },
         {
-          "name": "Makra-0.1.14-mac-x64.dmg",
+          "name": "Makra-0.1.15-mac-x64.dmg",
           "arch": "x64",
           "kind": "installer",
           "ext": "dmg",
-          "size": 387559995
+          "size": 218816069
         },
         {
-          "name": "Makra-0.1.14-mac-x64.zip",
+          "name": "Makra-0.1.15-mac-x64.zip",
           "arch": "x64",
           "kind": "archive",
           "ext": "zip",
-          "size": 390146360
+          "size": 242811442
         }
       ]
     }
   },
-  "version": "0.1.14",
-  "publishedAt": "2026-11-20T12:19:06.572Z"
+  "version": "0.1.15",
+  "publishedAt": "2026-12-04T23:27:55.895Z"
 }
