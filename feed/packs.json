@@ -15,21 +15,21 @@
       "env": null,
       "requires": [],
       "borrow": {},
-      "sizeBytes": 244691743,
+      "sizeBytes": 244306546,
       "builtAt": "2026-11-03T23:43:59.199Z",
       "commit": "7a7cb8f",
       "files": [
         {
           "name": "makra-stack-0.1.10-darwin-arm64.tgz",
           "platform": "darwin-arm64",
-          "size": 95041344,
-          "sha256": "9037a9c8abae34d4baa5cbc388ba367b29bd4099067cb2d258d47bfab2346faa"
+          "size": 94948255,
+          "sha256": "dbfc84f54f7494068f5988bc72508763b083edaae317d99b3ffaa97046bd7391"
         },
         {
           "name": "makra-stack-0.1.10-darwin-x64.tgz",
           "platform": "darwin-x64",
-          "size": 99538063,
-          "sha256": "bc9a3685389c1d8b7a498c0cb4e6e512595fea8860741d1327e6d1b65e69bd0b"
+          "size": 99445628,
+          "sha256": "51e4c20b583099fd4188547a53b87acebe5ba02a83ddc36003fcf6a9c5010983"
         }
       ]
     },
@@ -57,15 +57,15 @@
       "borrow": {
         "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
       },
-      "sizeBytes": 106469687,
+      "sizeBytes": 105891010,
       "builtAt": "2026-11-03T23:44:20.860Z",
       "commit": "7a7cb8f",
       "files": [
         {
           "name": "browser-agent-1.3.0-darwin-arm64.tgz",
           "platform": "darwin-arm64",
-          "size": 28119211,
-          "sha256": "1b3e5a8710cc24966cec9e8c1335b6287a09a6e97c08744b38ff3e539a06a431"
+          "size": 27985320,
+          "sha256": "a21496de7bc09f2b1876830d58a9ab59585fd3f8f249a48b489b4353497dc6e5"
         }
       ]
     },
@@ -93,15 +93,15 @@
       "borrow": {
         "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
       },
-      "sizeBytes": 41328606,
+      "sizeBytes": 41306315,
       "builtAt": "2026-11-03T23:44:32.881Z",
       "commit": "7a7cb8f",
       "files": [
         {
           "name": "image-agent-0.1.0-any.tgz",
           "platform": "any",
-          "size": 10643382,
-          "sha256": "58884a2b7aeb4dd53c577a591a1b9bca6cfdf7dc3fc8179220574c7a97411a1e"
+          "size": 10637940,
+          "sha256": "2ca0073b5c5df9b850b6963d16222b88ea85106e86c49475a861715e4a5ec9b7"
         }
       ]
     },
@@ -130,15 +130,15 @@
         "node_modules/@anthropic-ai": "node_modules/@anthropic-ai",
         "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
       },
-      "sizeBytes": 32131540,
+      "sizeBytes": 32092380,
       "builtAt": "2026-11-03T23:44:38.624Z",
       "commit": "7a7cb8f",
       "files": [
         {
           "name": "pm-system-0.1.0-any.tgz",
           "platform": "any",
-          "size": 7437901,
-          "sha256": "ebf3984abc4189cccd2d5ad939ee7457ef0a2b4ef0edf471d10320e1fdb2c025"
+          "size": 7429431,
+          "sha256": "271a1b4691bdebcb77bde8b0c7af63809b84e0ee37db47df350aa401b9a5fe13"
         }
       ]
     },
@@ -166,15 +166,15 @@
       "borrow": {
         "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
       },
-      "sizeBytes": 42568480,
+      "sizeBytes": 42538695,
       "builtAt": "2026-11-03T23:44:48.090Z",
       "commit": "7a7cb8f",
       "files": [
         {
           "name": "3dartist-agent-0.1.0-any.tgz",
           "platform": "any",
-          "size": 10983286,
-          "sha256": "7d8f648f0921efb18a3985f2208d6abc78a1e1f003bc15b5ec2c36831323e5b8"
+          "size": 10976238,
+          "sha256": "4f7f2a9be369fefd446a1993c35fdbec6264e7c9c811ebecaa91aecee420801b"
         }
       ]
     },
@@ -202,15 +202,15 @@
       "borrow": {
         "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
       },
-      "sizeBytes": 17547843,
+      "sizeBytes": 17533257,
       "builtAt": "2026-11-03T23:44:55.486Z",
       "commit": "7a7cb8f",
       "files": [
         {
           "name": "x-query-by-grok-agent-0.1.0-any.tgz",
           "platform": "any",
-          "size": 4086224,
-          "sha256": "b537ee1dacdec00d28004174c42c3181d56cc7d0304ec3ed13bd11643e6a833f"
+          "size": 4081960,
+          "sha256": "88024278f0b04f09ea439fb6bf1f93d7a8a687196b94efe92d4e6d14b2a03805"
         }
       ]
     },
@@ -238,18 +238,18 @@
       "borrow": {
         "mcp/node_modules/@anthropic-ai": "node_modules/@anthropic-ai"
       },
-      "sizeBytes": 30278392,
+      "sizeBytes": 30255434,
       "builtAt": "2026-11-03T23:44:59.879Z",
       "commit": "7a7cb8f",
       "files": [
         {
           "name": "agentmail-0.1.0-any.tgz",
           "platform": "any",
-          "size": 7612094,
-          "sha256": "3989d50a9494fc69a7e4820a5fe5637db37dca1517cac350f0ae94337a84f7e2"
+          "size": 7605767,
+          "sha256": "4432f82462d70080462fc9d5f8096f456a0cb4585b6c8d875b3964e1602bbdc0"
         }
       ]
     }
   },
-  "publishedAt": "2026-11-03T23:45:02.237Z"
+  "publishedAt": "2026-12-04T21:54:15.572Z"
 }
