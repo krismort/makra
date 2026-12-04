@@ -1,17 +1,17 @@
-version: 0.1.14
+version: 0.1.15
 files:
-  - url: Makra-0.1.14-mac-x64.zip
-    sha512: SFLgkII2vqWFJZ+2+1ytqUmLQxvXDK7kuFQc+8fTPdkO6mV5WbbOHMjJwtcez3vd3yAk1bQW7HLJg3MvYEmDkQ==
-    size: 390146360
-  - url: Makra-0.1.14-mac-arm64.zip
-    sha512: T468a2M/oLXkqcndrVgugtGylpyPjmoNb/9CitK4LXY6C6efGf9L9IMS0yKd5BmA9jOh45u5LSvPoHPvSrMTJg==
-    size: 378642587
-  - url: Makra-0.1.14-mac-x64.dmg
-    sha512: +/PXJtLhoGB9Ed+y7vsgrMCOLB/87yptZeMLbI2Fj91gZppsmRf+A3crPmPPPt0Lu0Nhr2+k2BYqi5X+wFqf0A==
-    size: 387559995
-  - url: Makra-0.1.14-mac-arm64.dmg
-    sha512: AStEPz3JkfQnw5OjfTcZJwV5YswOJLRWI0kU53tKOOYwTN5xV0P87Fh8U6cDiUvk4lq5QdPgJS6yJ3KWZLDR+w==
-    size: 376097863
-path: Makra-0.1.14-mac-x64.zip
-sha512: SFLgkII2vqWFJZ+2+1ytqUmLQxvXDK7kuFQc+8fTPdkO6mV5WbbOHMjJwtcez3vd3yAk1bQW7HLJg3MvYEmDkQ==
-releaseDate: '2026-11-20T12:19:05.299Z'
+  - url: Makra-0.1.15-mac-x64.zip
+    sha512: sbuFqroaXhbS14WcsOZGbM349EVCwuzCI9/I+eosTfEU24ZgKbMV6bvuSoK6fuuAMXd/tp5JgS4dHHgW7myj+g==
+    size: 242811442
+  - url: Makra-0.1.15-mac-arm64.zip
+    sha512: OFyT1qQfQhV36Za6ELly2mrTD+tyiDH9jne8/4xTGdDwQBsy+Upt8tvHQoZPxD+ys+2BYmdmVjA6AvoWWvxcCg==
+    size: 237466816
+  - url: Makra-0.1.15-mac-x64.dmg
+    sha512: O+8TaJCG0IFfdVNVtD1PQVfbCD6j6FXhRHGMfO6lgBTkcYnYvrKz3bt3dmQF62uRX7Q0tGnv17grm0c+EDJYiw==
+    size: 218816069
+  - url: Makra-0.1.15-mac-arm64.dmg
+    sha512: 9ObB4Q8T1Zd+AzXJ4YFh7g3ca5482f/TN5B+Q675pUrOVvIrBLXdaEInsJkstHnr14OgRwU7647GDN3TJ142Mg==
+    size: 214449281
+path: Makra-0.1.15-mac-x64.zip
+sha512: sbuFqroaXhbS14WcsOZGbM349EVCwuzCI9/I+eosTfEU24ZgKbMV6bvuSoK6fuuAMXd/tp5JgS4dHHgW7myj+g==
+releaseDate: '2026-12-04T23:25:25.124Z'
