@@ -1,0 +1,9 @@
+version: 0.1.15
+files:
+  - url: Makra-0.1.15-linux-x86_64.AppImage
+    sha512: Ar5s/41XOvhDhWxAmGd6Pazt61QV+MHCo13QOIkUxqaFX2VyNEyhTfmvzGzL9w3FMtuMJxN42StSVvsGIQAJ0w==
+    size: 205824497
+    blockMapSize: 213509
+path: Makra-0.1.15-linux-x86_64.AppImage
+sha512: Ar5s/41XOvhDhWxAmGd6Pazt61QV+MHCo13QOIkUxqaFX2VyNEyhTfmvzGzL9w3FMtuMJxN42StSVvsGIQAJ0w==
+releaseDate: '2026-12-05T22:11:14.646Z'
