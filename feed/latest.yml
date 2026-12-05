@@ -1,0 +1,14 @@
+version: 0.1.15
+files:
+  - url: Makra-0.1.15-win.exe
+    sha512: b1paHngNbWSWbKl4byty6Ksu0v9C0wfAUJk+qBrsScaIDcUMsmTNuDfr8YQZHeLOMbYCsryG/lj/mlOAPuPPdA==
+    size: 385984067
+  - url: Makra-0.1.15-win-x64.exe
+    sha512: 3wOriSx3Hjz/UEenKCMd5ZrN5PmllmJAnrag6CnXpy4VTRlVbznFzF1uQGGTfZitS/tboNvbHfx25MrZU2rs0g==
+    size: 207168417
+  - url: Makra-0.1.15-win-arm64.exe
+    sha512: rRMSqvvGPIg/Nhyaz750a3vo4KVWxPwAV4z1+4R22AbbwEFhXHa+y3MFk/+aOGAq8GU8sxI63x6r7gjJjBKDBA==
+    size: 179399364
+path: Makra-0.1.15-win.exe
+sha512: b1paHngNbWSWbKl4byty6Ksu0v9C0wfAUJk+qBrsScaIDcUMsmTNuDfr8YQZHeLOMbYCsryG/lj/mlOAPuPPdA==
+releaseDate: '2026-12-05T22:11:14.646Z'
