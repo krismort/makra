@@ -32,8 +32,60 @@
           "size": 242811442
         }
       ]
+    },
+    "linux": {
+      "version": "0.1.15",
+      "files": [
+        {
+          "name": "Makra-0.1.15-linux-arm64.AppImage",
+          "arch": "arm64",
+          "kind": "installer",
+          "ext": "AppImage",
+          "size": 184380390
+        },
+        {
+          "name": "Makra-0.1.15-linux-arm64.tar.gz",
+          "arch": "arm64",
+          "kind": "archive",
+          "ext": "tar.gz",
+          "size": 232738978
+        },
+        {
+          "name": "Makra-0.1.15-linux-x64.tar.gz",
+          "arch": "x64",
+          "kind": "archive",
+          "ext": "tar.gz",
+          "size": 253386058
+        },
+        {
+          "name": "Makra-0.1.15-linux-x86_64.AppImage",
+          "arch": "x64",
+          "kind": "installer",
+          "ext": "AppImage",
+          "size": 205824497
+        }
+      ]
+    },
+    "win32": {
+      "version": "0.1.15",
+      "files": [
+        {
+          "name": "Makra-0.1.15-win-arm64.exe",
+          "arch": "arm64",
+          "kind": "installer",
+          "ext": "exe",
+          "size": 179399364
+        },
+        {
+          "name": "Makra-0.1.15-win-x64.exe",
+          "arch": "x64",
+          "kind": "installer",
+          "ext": "exe",
+          "size": 207168417
+        }
+      ]
     }
   },
   "version": "0.1.15",
-  "publishedAt": "2026-12-04T23:27:55.895Z"
+  "publishedAt": "2026-12-05T22:12:09.147Z"
 }
