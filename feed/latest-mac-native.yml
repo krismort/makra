@@ -1,0 +1,8 @@
+version: 0.1.15
+files:
+  - url: Makra-Native-0.1.15-mac-arm64.zip
+    sha512: nHED4V8njcRXBTi6fBbL4N7C5rc3I4MeosV/yTyyeGqAuoT9QBEAsM7fTHm4LzreYVZeCzdDe0hoBR8H7Rjw3g==
+    size: 1983656
+path: Makra-Native-0.1.15-mac-arm64.zip
+sha512: nHED4V8njcRXBTi6fBbL4N7C5rc3I4MeosV/yTyyeGqAuoT9QBEAsM7fTHm4LzreYVZeCzdDe0hoBR8H7Rjw3g==
+releaseDate: '2026-12-05T23:24:00.163Z'
