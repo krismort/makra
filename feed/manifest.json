@@ -87,5 +87,20 @@
     }
   },
   "version": "0.1.15",
-  "publishedAt": "2026-12-05T22:12:09.147Z"
+  "publishedAt": "2026-12-05T22:12:09.147Z",
+  "native": {
+    "darwin": {
+      "version": "0.1.15",
+      "publishedAt": "2026-12-08T12:30:36.572Z",
+      "files": [
+        {
+          "name": "Makra-Native-0.1.15-mac-arm64.zip",
+          "arch": "arm64",
+          "kind": "installer",
+          "ext": "zip",
+          "size": 1983656
+        }
+      ]
+    }
+  }
 }
